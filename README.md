@@ -1,241 +1,166 @@
-<!--
-  GAUTAM THARU | PREMIUM DEVELOPER PROFILE
-  Theme: Midnight / Electric Blue / Chrome
--->
-
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=35&duration=2500&pause=1000&color=38BDF8&center=true&vCenter=true&width=850&height=75&lines=GAUTAM+THARU;FULL+STACK+DEVELOPER;BUILDING+THE+FUTURE+WITH+CODE" />
-
-<br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&duration=3000&pause=1000&color=94A3B8&center=true&vCenter=true&width=750&lines=Turning+ideas+into+real-world+products.;Engineering+modern+web+experiences.;Exploring+AI%2C+architecture+%26+innovation." />
-
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=Gautam99-coder&style=for-the-badge&color=0891B2&label=VISITORS" />
-
-<br/><br/>
-
-<a href="https://github.com/Gautam99-coder">
-<img src="https://img.shields.io/badge/GITHUB-0B0F19?style=for-the-badge&logo=github&logoColor=white"/>
+<div align="center"><img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=36&duration=2500&pause=900&color=38BDF8&center=true&vCenter=true&width=900&height=80&lines=GAUTAM+THARU;FULL+STACK+DEVELOPER;BUILDING+PRODUCTS+WITH+CODE+%26+AI" width="100%" /><p>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&duration=3500&pause=1000&color=94A3B8&center=true&vCenter=true&width=750&height=35&lines=Turning+ideas+into+real-world+products.;Engineering+modern+web+experiences.;Learning.+Building.+Improving+Every+Day." />
+</p><p>
+  <img src="https://komarev.com/ghpvc/?username=Gautam99-coder&style=for-the-badge&color=0EA5E9&label=PROFILE+VIEWS" />
+  <img src="https://img.shields.io/github/followers/Gautam99-coder?style=for-the-badge&color=0EA5E9&label=FOLLOWERS" />
+</p><a href="https://github.com/Gautam99-coder">
+  <img src="https://img.shields.io/badge/GITHUB-111827?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 <a href="https://www.linkedin.com/in/gautam-tharu-59909228a/">
-<img src="https://img.shields.io/badge/LINKEDIN-0B0F19?style=for-the-badge&logo=linkedin&logoColor=38BDF8"/>
+  <img src="https://img.shields.io/badge/LINKEDIN-111827?style=for-the-badge&logo=linkedin&logoColor=0A66C2" />
 </a>
 <a href="https://twitter.com/Gautam_Tharu">
-<img src="https://img.shields.io/badge/TWITTER-0B0F19?style=for-the-badge&logo=x&logoColor=white"/>
+  <img src="https://img.shields.io/badge/ X-111827?style=for-the-badge&logo=x&logoColor=white" />
 </a>
 <a href="mailto:gautamtharu1000@gmail.com">
-<img src="https://img.shields.io/badge/EMAIL-0B0F19?style=for-the-badge&logo=gmail&logoColor=EA4335"/>
-</a>
+  <img src="https://img.shields.io/badge/EMAIL-111827?style=for-the-badge&logo=gmail&logoColor=EA4335" />
+</a></div>---
 
-</div>
+<img align="right" width="300" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" />"01 / WHO AM I?"
 
----
+Hey! I'm Gautam Tharu.
 
-<img align="right" width="310" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
+A Full Stack Developer and B.Tech IT student passionate about building modern web applications, exploring AI technologies, and transforming ideas into useful products.
 
-## `01 / THE DEVELOPER`
-
-**Hello, World! I'm Gautam.**
-
-A Full Stack Developer passionate about engineering modern applications, exploring emerging technologies, and transforming ideas into practical software.
-
-I don't just want to write code. I want to understand how systems work, build meaningful products, and solve problems through technology.
+I enjoy working across frontend and backend development, integrating APIs, and continuously improving my engineering skills.
 
 - Full Stack Web Development
-- Modern Frontend & Backend Engineering
-- AI-powered application development
-- Scalable architecture & System Design
-- Open Source & Developer Community
+- MERN Stack Applications
+- REST API Development
+- AI-powered Web Applications
+- Modern UI/UX & Product Development
+- Exploring Backend Architecture
 
-<br clear="right"/>
+<br clear="right"/>---
 
----
+"02 / TECH STACK"
 
-## `02 / TECHNOLOGY MATRIX`
+<div align="center">FRONTEND DEVELOPMENT
 
-<div align="center">
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,vite&theme=dark" />
+</a><br/>BACKEND & DATABASE
 
-### FRONTEND ENGINEERING
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,postgres,python&theme=dark" />
+</a><br/>TOOLS & DEVELOPMENT ENVIRONMENT
 
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,vite,threejs&theme=dark" />
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma,docker&theme=dark" />
+</a></div>---
 
-<br/><br/>
+"03 / FEATURED PROJECTS"
 
-### BACKEND ENGINEERING
+<div align="center">◈ PROJECT SHOWCASE
 
-<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres,supabase,python&theme=dark" />
+Ideas transformed into working applications.
 
-<br/><br/>
+</div><table>
+<tr>
+<td width="50%" valign="top"><div align="center">🚀 HireMate
 
-### TOOLS & INFRASTRUCTURE
+<a href="https://hiremate-ashy.vercel.app/">
+<img src="https://img.shields.io/badge/EXPLORE_PROJECT-38BDF8?style=for-the-badge&logo=vercel&logoColor=white" />
+</a>AI Recruitment Platform
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,docker,linux,aws,figma&theme=dark" />
+</div>An AI-powered recruitment platform connecting recruiters and candidates.
 
-</div>
+- AI resume analysis with Groq
+- Job posting and applications
+- Candidate and recruiter dashboards
+- Interview management
+- Authentication and email verification
 
----
+Stack: React · Node.js · Express · MongoDB
 
-## `03 / SELECTED WORK`
+</td>
+<td width="50%" valign="top"><div align="center">🧭 PathPilot
 
-<div align="center">
+<a href="https://pathpilot-mern.vercel.app/">
+<img src="https://img.shields.io/badge/EXPLORE_PROJECT-38BDF8?style=for-the-badge&logo=vercel&logoColor=white" />
+</a>AI Learning & Career Platform
 
-### ◈ 01 — LEARNPROOF
+</div>A learning platform designed to help students discover career paths and structured resources.
 
-**THE NEXT GENERATION OF LEARNING RESOURCE DISCOVERY**
+- Learning roadmaps
+- Courses and resources
+- YouTube and PDF learning materials
+- Quizzes and feedback
+- Admin and student dashboards
 
-</div>
+Stack: React · Node.js · Express · MongoDB
 
-A platform designed to help developers discover, evaluate and compare learning resources based on real community feedback, usefulness and quality.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><div align="center">👟 SoleSphere
 
-| FEATURE | DESCRIPTION |
-|:---|:---|
-| Resource Discovery | Find learning resources |
-| Community Reviews | Share authentic experiences |
-| Rating System | Evaluate resource quality |
-| Voting System | Community-driven feedback |
-| AI Verification | AI-assisted resource evaluation |
+Footwear E-commerce Platform
 
-**CORE TECHNOLOGIES**
+</div>A modern footwear shopping application with integrated commerce functionality.
 
-`NEXT.JS` `TYPESCRIPT` `POSTGRESQL` `SUPABASE` `AI`
-
-<sub>STATUS: CURRENTLY BUILDING</sub>
-
----
-
-<div align="center">
-
-### ◈ 02 — SOLESPHERE
-
-**NEXT-GENERATION FOOTWEAR E-COMMERCE**
-
-<a href="https://solesphere-xvmu.onrender.com/">
-<img src="https://img.shields.io/badge/EXPLORE_LIVE_PROJECT-38BDF8?style=for-the-badge&logo=googlechrome&logoColor=black"/>
-</a>
-
-</div>
-
-A modern footwear shopping experience powered by the MERN stack.
-
-- Authentication with JWT and bcrypt
-- Product management and Cloudinary uploads
-- Shopping cart and wishlist
+- Product management
+- Cart and wishlist
 - Razorpay payment integration
-- Order management and cancellation
-- Admin dashboard and email notifications
+- Cloudinary image uploads
+- Authentication and email functionality
 
-`MONGODB` `EXPRESS` `REACT` `NODE.JS` `RAZORPAY`
+Stack: React · Node.js · Express · MongoDB
 
----
+</td>
+<td width="50%" valign="top"><div align="center">💡 More Projects
 
-<div align="center">
+Always Building Something New
 
-### ◈ 03 — PATHPILOT
+</div>Exploring ideas and building smaller applications to improve my engineering skills.
 
-**YOUR CAREER. YOUR ROADMAP. YOUR PROGRESS.**
-
-<a href="https://pathpilot-mern-1-frontend1.onrender.com/login">
-<img src="https://img.shields.io/badge/EXPLORE_LIVE_PROJECT-38BDF8?style=for-the-badge&logo=googlechrome&logoColor=black"/>
-</a>
-
-</div>
-
-A learning and career roadmap platform that helps learners follow structured paths and measure their progress.
-
-- Interactive learning roadmaps
-- Authentication and authorization
-- Quizzes and assessments
-- Learning progress tracking
-- Admin dashboard
-- Certificate functionality
-
-`MONGODB` `EXPRESS` `REACT` `NODE.JS`
-
----
-
-<div align="center">
+- Next.js applications
+- Backend APIs
+- AI integrations
+- Database-driven applications
+- UI/UX experiments
 
 <a href="https://github.com/Gautam99-coder?tab=repositories">
-<img src="https://img.shields.io/badge/VIEW_ALL_PROJECTS-111827?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+<img src="https://img.shields.io/badge/VIEW_ALL_REPOSITORIES-111827?style=for-the-badge&logo=github&logoColor=white" />
+</a></td>
+</tr>
+</table>---
 
-</div>
+"04 / GITHUB ANALYTICS"
 
----
+<div align="center"><a href="https://github.com/Gautam99-coder">
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=Gautam99-coder&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+</a><a href="https://github.com/Gautam99-coder">
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gautam99-coder&layout=compact&theme=tokyonight&hide_border=true" />
+</a><br/><img width="75%" src="https://github-readme-streak-stats.herokuapp.com/?user=Gautam99-coder&theme=tokyonight&hide_border=true" /><br/><img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Gautam99-coder&theme=tokyo-night&hide_border=true&area=true" /></div>---
 
-## `04 / GITHUB PERFORMANCE`
+"05 / GITHUB TROPHIES"
 
-<div align="center">
+<div align="center"><img width="95%" src="https://github-profile-trophy.vercel.app/?username=Gautam99-coder&theme=algolia&no-frame=true&no-bg=true&margin-w=8&row=1" /></div>---
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Gautam99-coder&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
+"06 / CONTRIBUTION SNAKE"
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gautam99-coder&layout=compact&theme=tokyonight&hide_border=true&langs_count=8"/>
+<div align="center"><img src="https://raw.githubusercontent.com/Gautam99-coder/Gautam99-coder/output/github-snake-dark.svg" width="100%" alt="GitHub contribution snake animation" /></div>---
 
-<br/><br/>
+"07 / CURRENTLY EXPLORING"
 
-<img width="75%" src="https://streak-stats.demolab.com?user=Gautam99-coder&theme=tokyonight&hide_border=true"/>
-
-</div>
-
----
-
-## `05 / CONTRIBUTION ACTIVITY`
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/Gautam99-coder/Gautam99-coder/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution animation"/>
-
-</div>
-
----
-
-## `06 / CURRENT RESEARCH & DEVELOPMENT`
-
-<div align="center">
-
-| DOMAIN | CURRENT DIRECTION |
-|:---|:---|
-| NEXT.JS | Modern full-stack architecture |
-| TYPESCRIPT | Type-safe engineering |
-| ARTIFICIAL INTELLIGENCE | AI-powered products |
-| SYSTEM DESIGN | Scalable architecture |
-| DEVOPS | Docker, CI/CD, AWS |
-| DSA | Problem-solving & algorithms |
-
-</div>
+<div align="center"><img src="https://img.shields.io/badge/TypeScript-Exploring-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+<img src="https://img.shields.io/badge/Next.js-Developing-FFFFFF?style=flat-square&logo=nextdotjs&logoColor=black" />
+<img src="https://img.shields.io/badge/Docker-Learning-2496ED?style=flat-square&logo=docker&logoColor=white" />
+<img src="https://img.shields.io/badge/System_Design-Learning-8B5CF6?style=flat-square" />
+<img src="https://img.shields.io/badge/AI_Integration-Exploring-06B6D4?style=flat-square" /></div>- Building better backend systems.
+- Understanding software architecture.
+- Improving problem-solving and DSA.
+- Exploring AI-powered products.
 
 ---
 
-## `07 / BEYOND THE CODE`
+<div align="center">"LET'S BUILD SOMETHING MEANINGFUL."
 
-<div align="center">
+Code • Create • Learn • Repeat
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3500&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Think+deeply.;Build+fearlessly.;Debug+relentlessly.;Never+stop+learning."/>
-
-<br/><br/>
-
-**OPEN TO COLLABORATION · OPEN SOURCE · DEVELOPER OPPORTUNITIES**
-
-<br/>
-
-<a href="https://www.linkedin.com/in/gautam-tharu-59909228a/">
-<img src="https://img.shields.io/badge/LET'S_CONNECT-0B0F19?style=for-the-badge&logo=linkedin&logoColor=38BDF8"/>
-</a>
 <a href="mailto:gautamtharu1000@gmail.com">
-<img src="https://img.shields.io/badge/START_A_CONVERSATION-0B0F19?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
+  <img src="https://img.shields.io/badge/LET'S_CONNECT-38BDF8?style=for-the-badge&logo=gmail&logoColor=white" />
+</a><br/><br/>
 
-<br/><br/>
-
-### `while (alive) { learn(); build(); innovate(); }`
-
-<sub>ENGINEERED WITH CURIOSITY · POWERED BY COFFEE · DRIVEN BY IDEAS</sub>
-
-<br/>
-
-**© GAUTAM THARU**
-
-</div>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:075985,100:0EA5E9&height=120&section=footer" /></div>
